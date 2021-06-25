@@ -1,0 +1,1 @@
+![The Yoo-Math Logo](https://www.media.yoo-babobo.com/images/logos/Yoo-Math.png)
